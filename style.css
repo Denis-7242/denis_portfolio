@@ -93,6 +93,7 @@ h1, h2, h3 {
 .name {
   background: linear-gradient(90deg, #a78bfa, #0ea5a4);
   -webkit-background-clip: text;
+  background-clip: text;
   color: transparent;
   font-weight: 800;
 }
