@@ -1,0 +1,270 @@
+/* ---------- GLOBAL ---------- */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #f2f4f8;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 1.5rem;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, h2, h3 {
+  margin: 0 0 1rem;
+}
+
+/* ---------- HEADER ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 700;
+  color: #a78bfa;
+  font-size: 1.3rem;
+}
+
+.logo span {
+  color: #0ea5a4;
+}
+
+.nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav a {
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #0ea5a4;
+  text-shadow: 0 0 8px #0ea5a4;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  padding: 4rem 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.hero-intro {
+  flex: 1 1 400px;
+  max-width: 550px;
+}
+
+.hero-photo {
+  flex: 1 1 300px;
+  display: flex;
+  justify-content: center;
+}
+
+.name {
+  background: linear-gradient(90deg, #a78bfa, #0ea5a4);
+  -webkit-background-clip: text;
+  color: transparent;
+  font-weight: 800;
+}
+
+.role {
+  color: #0ea5a4;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.lead {
+  color: #cfcde7;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  padding: 0.7rem 1.4rem;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #0ea5a4, #a78bfa);
+  color: #000;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(167, 139, 250, 0.5);
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(167, 139, 250, 0.8);
+}
+
+.btn.ghost {
+  background: transparent;
+  color: #a78bfa;
+  border: 1px solid #a78bfa;
+  box-shadow: 0 0 10px rgba(167, 139, 250, 0.4);
+}
+
+/* ---------- PHOTO ---------- */
+.photo-frame {
+  width: 300px;
+  height: 300px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 35px rgba(167, 139, 250, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo-frame:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 45px rgba(14, 165, 164, 0.8);
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* ---------- SKILLS & TOOLS ---------- */
+.skills-grid,
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1.2rem;
+  text-align: center;
+}
+
+.skill i,
+.tools-grid i {
+  font-size: 3rem;
+  transition: 0.3s;
+}
+
+.skill p,
+.tools-grid p {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.skill,
+.tools-grid div {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1rem;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(167, 139, 250, 0.2);
+}
+
+.skill:hover,
+.tools-grid div:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 20px rgba(14, 165, 164, 0.4);
+}
+
+/* ---------- CONTACT ---------- */
+.contact {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.contact-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.contact-btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: 30px;
+  color: #fff;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.1);
+}
+
+.contact-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+.whatsapp {
+  background: #25d366;
+}
+
+.gmail {
+  background: #ea4335;
+}
+
+.instagram {
+  background: #e1306c;
+}
+
+/* ---------- FOOTER ---------- */
+.site-footer {
+  text-align: center;
+  padding: 1.2rem;
+  background: rgba(0, 0, 0, 0.4);
+  margin-top: 3rem;
+  color: #bbb;
+  font-size: 0.9rem;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-photo {
+    order: -1;
+  }
+
+  .photo-frame {
+    width: 250px;
+    height: 250px;
+    margin: 0 auto;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+}
